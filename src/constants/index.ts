@@ -51,7 +51,6 @@ export const MAX_FILE_SIZE = 3 * 1024 * 1024; // 3MB in bytes
 export const ALLOWED_TYPES = [
     "image/png",
     "image/jpeg",
-    "image/jpg",
     "image/webp",
 ];
 
